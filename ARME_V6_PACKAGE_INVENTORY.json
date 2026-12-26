@@ -1,0 +1,421 @@
+{
+  "package": "ARME ULTRA PREMIUM SOCIAL STUDIO V6",
+  "version": "6.0",
+  "product_image_count": 100,
+  "product_images": [
+    {
+      "file": "AAL-01.jpg",
+      "bytes": 146795
+    },
+    {
+      "file": "AAL-03.jpg",
+      "bytes": 151466
+    },
+    {
+      "file": "AAL-04.jpg",
+      "bytes": 162985
+    },
+    {
+      "file": "AAL-05.jpg",
+      "bytes": 122388
+    },
+    {
+      "file": "ABL-02.jpg",
+      "bytes": 93989
+    },
+    {
+      "file": "ABL-03.jpg",
+      "bytes": 110456
+    },
+    {
+      "file": "ADL-03.jpg",
+      "bytes": 158180
+    },
+    {
+      "file": "ADL-04.jpg",
+      "bytes": 161014
+    },
+    {
+      "file": "ADL-0466.jpg",
+      "bytes": 165188
+    },
+    {
+      "file": "ADL-05 ANTIQUE.jpg",
+      "bytes": 183406
+    },
+    {
+      "file": "ADL-05.jpg",
+      "bytes": 165503
+    },
+    {
+      "file": "ADL-05br.jpg",
+      "bytes": 162303
+    },
+    {
+      "file": "AHB-2CK.jpg",
+      "bytes": 228470
+    },
+    {
+      "file": "AHB-2CKaa.jpg",
+      "bytes": 272797
+    },
+    {
+      "file": "AIH-01.jpg",
+      "bytes": 122144
+    },
+    {
+      "file": "AIH-011.jpg",
+      "bytes": 130721
+    },
+    {
+      "file": "AIH-02.jpg",
+      "bytes": 126334
+    },
+    {
+      "file": "AIH-03.jpg",
+      "bytes": 132007
+    },
+    {
+      "file": "AIH-031.jpg",
+      "bytes": 140997
+    },
+    {
+      "file": "AIH-032.jpg",
+      "bytes": 128500
+    },
+    {
+      "file": "AIH-04.jpg",
+      "bytes": 137699
+    },
+    {
+      "file": "AIH-041.jpg",
+      "bytes": 135664
+    },
+    {
+      "file": "AIH-042.jpg",
+      "bytes": 123315
+    },
+    {
+      "file": "AIH-043.jpg",
+      "bytes": 130690
+    },
+    {
+      "file": "AIH-044.jpg",
+      "bytes": 142539
+    },
+    {
+      "file": "AIH-05.jpg",
+      "bytes": 124981
+    },
+    {
+      "file": "AIH-06.jpg",
+      "bytes": 127681
+    },
+    {
+      "file": "AIH-07.jpg",
+      "bytes": 142959
+    },
+    {
+      "file": "AIH-08.jpg",
+      "bytes": 127366
+    },
+    {
+      "file": "AIH-101.jpg",
+      "bytes": 131264
+    },
+    {
+      "file": "AIH-102.jpg",
+      "bytes": 132524
+    },
+    {
+      "file": "AIH-111.jpg",
+      "bytes": 141604
+    },
+    {
+      "file": "AIH-112 D1.jpg",
+      "bytes": 156867
+    },
+    {
+      "file": "AIH-112 D2.jpg",
+      "bytes": 126791
+    },
+    {
+      "file": "AIH-112 D3.jpg",
+      "bytes": 157033
+    },
+    {
+      "file": "AIH-112 DDUEL.jpg",
+      "bytes": 154315
+    },
+    {
+      "file": "AIH-112 DUEL.jpg",
+      "bytes": 141802
+    },
+    {
+      "file": "AIH-112.jpg",
+      "bytes": 146070
+    },
+    {
+      "file": "AIH-113.jpg",
+      "bytes": 140088
+    },
+    {
+      "file": "AIH-114.jpg",
+      "bytes": 152491
+    },
+    {
+      "file": "AIH-117.jpg",
+      "bytes": 123294
+    },
+    {
+      "file": "AIH-118.jpg",
+      "bytes": 126736
+    },
+    {
+      "file": "AIH-12.jpg",
+      "bytes": 134429
+    },
+    {
+      "file": "AIH-121.jpg",
+      "bytes": 117962
+    },
+    {
+      "file": "AIH-151.jpg",
+      "bytes": 129519
+    },
+    {
+      "file": "AIH-152.jpg",
+      "bytes": 120167
+    },
+    {
+      "file": "AIH-153.jpg",
+      "bytes": 146757
+    },
+    {
+      "file": "AIH-154.jpg",
+      "bytes": 110125
+    },
+    {
+      "file": "AIH-156.jpg",
+      "bytes": 127419
+    },
+    {
+      "file": "AIH-161.jpg",
+      "bytes": 133442
+    },
+    {
+      "file": "AIH-162.jpg",
+      "bytes": 147048
+    },
+    {
+      "file": "AIH-171.jpg",
+      "bytes": 143764
+    },
+    {
+      "file": "AIH-172.jpg",
+      "bytes": 138516
+    },
+    {
+      "file": "AIH-181.jpg",
+      "bytes": 141522
+    },
+    {
+      "file": "AML-01.jpg",
+      "bytes": 147354
+    },
+    {
+      "file": "AML-03.jpg",
+      "bytes": 109769
+    },
+    {
+      "file": "AML-ECO.jpg",
+      "bytes": 123170
+    },
+    {
+      "file": "ASH P-01.jpg",
+      "bytes": 119708
+    },
+    {
+      "file": "ASH-020.jpg",
+      "bytes": 122240
+    },
+    {
+      "file": "ASH-021.jpg",
+      "bytes": 128276
+    },
+    {
+      "file": "ASH-022.jpg",
+      "bytes": 116233
+    },
+    {
+      "file": "ASH-201.jpg",
+      "bytes": 122437
+    },
+    {
+      "file": "ASH-202.jpg",
+      "bytes": 125564
+    },
+    {
+      "file": "ASH-203.jpg",
+      "bytes": 132927
+    },
+    {
+      "file": "ASH-251.jpg",
+      "bytes": 134909
+    },
+    {
+      "file": "ASH-252.jpg",
+      "bytes": 127977
+    },
+    {
+      "file": "ASH-801.jpg",
+      "bytes": 119450
+    },
+    {
+      "file": "ASH-822.jpg",
+      "bytes": 119914
+    },
+    {
+      "file": "ASH-823.jpg",
+      "bytes": 111099
+    },
+    {
+      "file": "ASH-833.jpg",
+      "bytes": 117533
+    },
+    {
+      "file": "ASH-851.jpg",
+      "bytes": 117653
+    },
+    {
+      "file": "ASH-852.jpg",
+      "bytes": 122595
+    },
+    {
+      "file": "ASZH-01.jpg",
+      "bytes": 105656
+    },
+    {
+      "file": "ASZH-02.jpg",
+      "bytes": 130603
+    },
+    {
+      "file": "ASZH-03.jpg",
+      "bytes": 138851
+    },
+    {
+      "file": "ASZH-04.jpg",
+      "bytes": 138060
+    },
+    {
+      "file": "ASZH-05.jpg",
+      "bytes": 149899
+    },
+    {
+      "file": "ASZH-06.jpg",
+      "bytes": 151939
+    },
+    {
+      "file": "ASZH-07.jpg",
+      "bytes": 128025
+    },
+    {
+      "file": "ASZH-08.jpg",
+      "bytes": 130010
+    },
+    {
+      "file": "ASZH-09.jpg",
+      "bytes": 133263
+    },
+    {
+      "file": "ASZH-11.jpg",
+      "bytes": 141848
+    },
+    {
+      "file": "ASZH-12.jpg",
+      "bytes": 130869
+    },
+    {
+      "file": "ASZH-13.jpg",
+      "bytes": 143660
+    },
+    {
+      "file": "ATB-1CK.jpg",
+      "bytes": 185315
+    },
+    {
+      "file": "ATB-2CKa.jpg",
+      "bytes": 265411
+    },
+    {
+      "file": "AVB-1CKs.jpg",
+      "bytes": 162814
+    },
+    {
+      "file": "COBRA.jpg",
+      "bytes": 180511
+    },
+    {
+      "file": "CY-01 D.jpg",
+      "bytes": 137968
+    },
+    {
+      "file": "CY-01 MINI.jpg",
+      "bytes": 125141
+    },
+    {
+      "file": "CY-01 S.jpg",
+      "bytes": 118486
+    },
+    {
+      "file": "CY-01.jpg",
+      "bytes": 136815
+    },
+    {
+      "file": "CY-03 BS.jpg",
+      "bytes": 135313
+    },
+    {
+      "file": "CY-03 D.jpg",
+      "bytes": 117266
+    },
+    {
+      "file": "CY-03.jpg",
+      "bytes": 139084
+    },
+    {
+      "file": "CY-04 BH.jpg",
+      "bytes": 139673
+    },
+    {
+      "file": "CY-04.jpg",
+      "bytes": 129991
+    },
+    {
+      "file": "CY-14B.jpg",
+      "bytes": 129343
+    },
+    {
+      "file": "Long Shackle.jpg",
+      "bytes": 188109
+    },
+    {
+      "file": "cylinder.jpg",
+      "bytes": 176692
+    }
+  ],
+  "primary_app": "index.html",
+  "policy": "ARME_SOCIAL_PROMPT_COMMAND_V6.json",
+  "new_features": [
+    "actual canvas poster PNG/JPG export",
+    "actual motion-poster WebM export"
+  ],
+  "preserved_features": [
+    "poster prompt generator",
+    "video prompt generator exact 900 chars",
+    "caption and hashtags",
+    "live showcase run sheet",
+    "taxonomy and SKU",
+    "product catalogue"
+  ]
+}

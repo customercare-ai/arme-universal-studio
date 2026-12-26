@@ -1,0 +1,537 @@
+{
+  "package": "ARME Universal Advanced Creative & Product Engineering Studio",
+  "version": "8.0.0",
+  "entrypoint": "index.html",
+  "github_pages_compatible": true,
+  "product_images": 100,
+  "preserved_from": "V7.1",
+  "new_modules": [
+    "3D CAD asset preview",
+    "CGI/VFX render job handoff",
+    "Social campaign scheduler",
+    "Analytics CSV import",
+    "Product rule-based QA",
+    "Local approval/audit log",
+    "Security readiness report"
+  ],
+  "limitations": [
+    "No direct social publishing until OAuth and secure backend connected",
+    "No live analytics API",
+    "No Blender/Unreal rendering execution in static browser",
+    "No enterprise identity/RBAC or tamper-proof server audit in static frontend"
+  ],
+  "files": [
+    {
+      "path": "README_V5.txt",
+      "bytes": 1301
+    },
+    {
+      "path": "ARME_V5_CHANGELOG.txt",
+      "bytes": 961
+    },
+    {
+      "path": "ARME_V8_CHANGELOG.txt",
+      "bytes": 864
+    },
+    {
+      "path": "ARME_V7_CHANGELOG.txt",
+      "bytes": 765
+    },
+    {
+      "path": "ARME_V4_FINAL_RULES_AND_AUDIT.txt",
+      "bytes": 6145
+    },
+    {
+      "path": "ARME_V7_1_FUNCTIONAL_AUDIT.md",
+      "bytes": 5070
+    },
+    {
+      "path": "ARME_V5_FINAL_CREATIVE_STANDARD.txt",
+      "bytes": 4207
+    },
+    {
+      "path": "ARME_V5_PACKAGE_INVENTORY.json",
+      "bytes": 6694
+    },
+    {
+      "path": "ARME_SOCIAL_PROMPT_COMMAND_V7.json",
+      "bytes": 31560
+    },
+    {
+      "path": "ARME_SOCIAL_PROMPT_COMMAND_V6.json",
+      "bytes": 20187
+    },
+    {
+      "path": "README_GITHUB_V7.md",
+      "bytes": 3101
+    },
+    {
+      "path": "ARME_V6_CHANGELOG.txt",
+      "bytes": 1150
+    },
+    {
+      "path": "index.html",
+      "bytes": 140230
+    },
+    {
+      "path": "ARME_V7_1_CHANGELOG.txt",
+      "bytes": 621
+    },
+    {
+      "path": "ARME_UNIVERSAL_ADVANCED_FILTER_V7.json",
+      "bytes": 9487
+    },
+    {
+      "path": "ARME_V5_BACKGROUND_CONTRAST_LIBRARY.json",
+      "bytes": 2429
+    },
+    {
+      "path": "ARME_V6_PACKAGE_INVENTORY.json",
+      "bytes": 6948
+    },
+    {
+      "path": "ARME_V8_FUNCTIONAL_AUDIT.md",
+      "bytes": 2482
+    },
+    {
+      "path": "ARME_ENGINEERING_MODULES_V8.json",
+      "bytes": 3962
+    },
+    {
+      "path": "README_V4.txt",
+      "bytes": 1418
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 26
+    },
+    {
+      "path": "README_GITHUB_V8.md",
+      "bytes": 2724
+    },
+    {
+      "path": "ARME_V8_BACKEND_INTEGRATION_SPEC.md",
+      "bytes": 3108
+    },
+    {
+      "path": "V4_CHANGELOG.txt",
+      "bytes": 670
+    },
+    {
+      "path": "ARME_V7_PACKAGE_INVENTORY.json",
+      "bytes": 7547
+    },
+    {
+      "path": "README_V6.txt",
+      "bytes": 1805
+    },
+    {
+      "path": "product-images/AIH-07.jpg",
+      "bytes": 142959
+    },
+    {
+      "path": "product-images/Long Shackle.jpg",
+      "bytes": 188109
+    },
+    {
+      "path": "product-images/AIH-02.jpg",
+      "bytes": 126334
+    },
+    {
+      "path": "product-images/ASZH-13.jpg",
+      "bytes": 143660
+    },
+    {
+      "path": "product-images/ADL-04.jpg",
+      "bytes": 161014
+    },
+    {
+      "path": "product-images/ASH-822.jpg",
+      "bytes": 119914
+    },
+    {
+      "path": "product-images/ASH-021.jpg",
+      "bytes": 128276
+    },
+    {
+      "path": "product-images/AHB-2CKaa.jpg",
+      "bytes": 272797
+    },
+    {
+      "path": "product-images/AIH-172.jpg",
+      "bytes": 138516
+    },
+    {
+      "path": "product-images/CY-03.jpg",
+      "bytes": 139084
+    },
+    {
+      "path": "product-images/AAL-05.jpg",
+      "bytes": 122388
+    },
+    {
+      "path": "product-images/ADL-05 ANTIQUE.jpg",
+      "bytes": 183406
+    },
+    {
+      "path": "product-images/AAL-03.jpg",
+      "bytes": 151466
+    },
+    {
+      "path": "product-images/AHB-2CK.jpg",
+      "bytes": 228470
+    },
+    {
+      "path": "product-images/ASZH-05.jpg",
+      "bytes": 149899
+    },
+    {
+      "path": "product-images/CY-01 S.jpg",
+      "bytes": 118486
+    },
+    {
+      "path": "product-images/CY-01 D.jpg",
+      "bytes": 137968
+    },
+    {
+      "path": "product-images/ASH-020.jpg",
+      "bytes": 122240
+    },
+    {
+      "path": "product-images/AVB-1CKs.jpg",
+      "bytes": 162814
+    },
+    {
+      "path": "product-images/ASZH-01.jpg",
+      "bytes": 105656
+    },
+    {
+      "path": "product-images/ASH-852.jpg",
+      "bytes": 122595
+    },
+    {
+      "path": "product-images/AIH-112 D2.jpg",
+      "bytes": 126791
+    },
+    {
+      "path": "product-images/ASZH-11.jpg",
+      "bytes": 141848
+    },
+    {
+      "path": "product-images/ASZH-02.jpg",
+      "bytes": 130603
+    },
+    {
+      "path": "product-images/AIH-171.jpg",
+      "bytes": 143764
+    },
+    {
+      "path": "product-images/AIH-06.jpg",
+      "bytes": 127681
+    },
+    {
+      "path": "product-images/CY-03 BS.jpg",
+      "bytes": 135313
+    },
+    {
+      "path": "product-images/ASH-801.jpg",
+      "bytes": 119450
+    },
+    {
+      "path": "product-images/ASH-203.jpg",
+      "bytes": 132927
+    },
+    {
+      "path": "product-images/AAL-04.jpg",
+      "bytes": 162985
+    },
+    {
+      "path": "product-images/ASZH-07.jpg",
+      "bytes": 128025
+    },
+    {
+      "path": "product-images/CY-04 BH.jpg",
+      "bytes": 139673
+    },
+    {
+      "path": "product-images/AIH-112 DDUEL.jpg",
+      "bytes": 154315
+    },
+    {
+      "path": "product-images/AML-ECO.jpg",
+      "bytes": 123170
+    },
+    {
+      "path": "product-images/ASZH-08.jpg",
+      "bytes": 130010
+    },
+    {
+      "path": "product-images/ADL-05br.jpg",
+      "bytes": 162303
+    },
+    {
+      "path": "product-images/AIH-04.jpg",
+      "bytes": 137699
+    },
+    {
+      "path": "product-images/AIH-111.jpg",
+      "bytes": 141604
+    },
+    {
+      "path": "product-images/AIH-153.jpg",
+      "bytes": 146757
+    },
+    {
+      "path": "product-images/CY-01 MINI.jpg",
+      "bytes": 125141
+    },
+    {
+      "path": "product-images/ASZH-06.jpg",
+      "bytes": 151939
+    },
+    {
+      "path": "product-images/ATB-2CKa.jpg",
+      "bytes": 265411
+    },
+    {
+      "path": "product-images/ABL-03.jpg",
+      "bytes": 110456
+    },
+    {
+      "path": "product-images/AIH-112 D3.jpg",
+      "bytes": 157033
+    },
+    {
+      "path": "product-images/ABL-02.jpg",
+      "bytes": 93989
+    },
+    {
+      "path": "product-images/CY-04.jpg",
+      "bytes": 129991
+    },
+    {
+      "path": "product-images/ASH-823.jpg",
+      "bytes": 111099
+    },
+    {
+      "path": "product-images/ASZH-04.jpg",
+      "bytes": 138060
+    },
+    {
+      "path": "product-images/ASH P-01.jpg",
+      "bytes": 119708
+    },
+    {
+      "path": "product-images/cylinder.jpg",
+      "bytes": 176692
+    },
+    {
+      "path": "product-images/AIH-113.jpg",
+      "bytes": 140088
+    },
+    {
+      "path": "product-images/AIH-181.jpg",
+      "bytes": 141522
+    },
+    {
+      "path": "product-images/AIH-151.jpg",
+      "bytes": 129519
+    },
+    {
+      "path": "product-images/AIH-152.jpg",
+      "bytes": 120167
+    },
+    {
+      "path": "product-images/ADL-05.jpg",
+      "bytes": 165503
+    },
+    {
+      "path": "product-images/ASH-833.jpg",
+      "bytes": 117533
+    },
+    {
+      "path": "product-images/AIH-118.jpg",
+      "bytes": 126736
+    },
+    {
+      "path": "product-images/ASH-022.jpg",
+      "bytes": 116233
+    },
+    {
+      "path": "product-images/AIH-112 D1.jpg",
+      "bytes": 156867
+    },
+    {
+      "path": "product-images/AIH-121.jpg",
+      "bytes": 117962
+    },
+    {
+      "path": "product-images/AIH-112.jpg",
+      "bytes": 146070
+    },
+    {
+      "path": "product-images/ASH-201.jpg",
+      "bytes": 122437
+    },
+    {
+      "path": "product-images/AML-01.jpg",
+      "bytes": 147354
+    },
+    {
+      "path": "product-images/ASH-851.jpg",
+      "bytes": 117653
+    },
+    {
+      "path": "product-images/AIH-044.jpg",
+      "bytes": 142539
+    },
+    {
+      "path": "product-images/CY-01.jpg",
+      "bytes": 136815
+    },
+    {
+      "path": "product-images/ATB-1CK.jpg",
+      "bytes": 185315
+    },
+    {
+      "path": "product-images/AIH-112 DUEL.jpg",
+      "bytes": 141802
+    },
+    {
+      "path": "product-images/AIH-156.jpg",
+      "bytes": 127419
+    },
+    {
+      "path": "product-images/ASZH-09.jpg",
+      "bytes": 133263
+    },
+    {
+      "path": "product-images/AIH-12.jpg",
+      "bytes": 134429
+    },
+    {
+      "path": "product-images/AIH-032.jpg",
+      "bytes": 128500
+    },
+    {
+      "path": "product-images/AAL-01.jpg",
+      "bytes": 146795
+    },
+    {
+      "path": "product-images/AIH-161.jpg",
+      "bytes": 133442
+    },
+    {
+      "path": "product-images/AIH-042.jpg",
+      "bytes": 123315
+    },
+    {
+      "path": "product-images/ASH-202.jpg",
+      "bytes": 125564
+    },
+    {
+      "path": "product-images/AIH-041.jpg",
+      "bytes": 135664
+    },
+    {
+      "path": "product-images/ADL-03.jpg",
+      "bytes": 158180
+    },
+    {
+      "path": "product-images/AIH-162.jpg",
+      "bytes": 147048
+    },
+    {
+      "path": "product-images/AIH-114.jpg",
+      "bytes": 152491
+    },
+    {
+      "path": "product-images/AIH-031.jpg",
+      "bytes": 140997
+    },
+    {
+      "path": "product-images/ASH-251.jpg",
+      "bytes": 134909
+    },
+    {
+      "path": "product-images/AIH-011.jpg",
+      "bytes": 130721
+    },
+    {
+      "path": "product-images/CY-03 D.jpg",
+      "bytes": 117266
+    },
+    {
+      "path": "product-images/CY-14B.jpg",
+      "bytes": 129343
+    },
+    {
+      "path": "product-images/AIH-05.jpg",
+      "bytes": 124981
+    },
+    {
+      "path": "product-images/AIH-03.jpg",
+      "bytes": 132007
+    },
+    {
+      "path": "product-images/AIH-01.jpg",
+      "bytes": 122144
+    },
+    {
+      "path": "product-images/AML-03.jpg",
+      "bytes": 109769
+    },
+    {
+      "path": "product-images/ASH-252.jpg",
+      "bytes": 127977
+    },
+    {
+      "path": "product-images/COBRA.jpg",
+      "bytes": 180511
+    },
+    {
+      "path": "product-images/ADL-0466.jpg",
+      "bytes": 165188
+    },
+    {
+      "path": "product-images/AIH-08.jpg",
+      "bytes": 127366
+    },
+    {
+      "path": "product-images/AIH-043.jpg",
+      "bytes": 130690
+    },
+    {
+      "path": "product-images/ASZH-12.jpg",
+      "bytes": 130869
+    },
+    {
+      "path": "product-images/ASZH-03.jpg",
+      "bytes": 138851
+    },
+    {
+      "path": "product-images/AIH-154.jpg",
+      "bytes": 110125
+    },
+    {
+      "path": "product-images/AIH-117.jpg",
+      "bytes": 123294
+    },
+    {
+      "path": "product-images/AIH-101.jpg",
+      "bytes": 131264
+    },
+    {
+      "path": "product-images/AIH-102.jpg",
+      "bytes": 132524
+    },
+    {
+      "path": "reference-guides/Taxonomy_Reference.jpeg",
+      "bytes": 266679
+    },
+    {
+      "path": "reference-guides/Master_SKU_Policy.png",
+      "bytes": 2877899
+    }
+  ]
+}

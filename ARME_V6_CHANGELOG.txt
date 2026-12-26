@@ -1,0 +1,26 @@
+V6 CHANGELOG — NO V5 FEATURE REMOVED
+PRESERVED:
+- Product catalogue, filters, taxonomy, Master SKU and product data
+- 100 original product images
+- Poster Prompt Generator
+- Video Prompt Generator and exact 900-character validation
+- Caption + Hashtag Generator
+- Live Showcase Run Sheet
+- Contrast-first category-specific design recommendations
+- Original product geometry protection and verified-claims policy
+
+ADDED:
+- Actual Poster Builder using HTML Canvas.
+- Catalogue image selection or approved original image upload.
+- 4:5, 9:16, 1:1 and 16:9 poster canvas.
+- Architectural Editorial, Premium Studio, Technical Minimal and Cinematic Contrast layouts.
+- Product-aware background and contrast controls.
+- Actual PNG and JPG export.
+- Actual motion-poster video builder using Canvas + MediaRecorder.
+- 9:16, 16:9 and 1:1 video ratios; 10, 15, 20 and 30 second duration.
+- WebM video export where supported by browser.
+
+LIMITATIONS:
+- Browser poster composition is not remote AI image generation.
+- Motion-poster video is not generative AI video or true 3D product rotation.
+- WebM is exported; MP4 conversion needs a separate editor/encoder.

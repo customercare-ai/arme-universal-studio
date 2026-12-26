@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ARME Level 10 Acceptance Gate</title>
+<style>
+:root{--ink:#182533;--muted:#667584;--line:#dce3e9;--bg:#f3f6f8;--orange:#bd5d19;--green:#137547;--red:#b42318;--amber:#9a6700}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Arial,sans-serif}header{background:#1f2d3b;color:#fff;padding:22px max(18px,calc((100% - 1180px)/2))}header h1{margin:0;font-size:25px}header p{margin:5px 0 0;color:#c7d1da}main{max-width:1180px;margin:20px auto;padding:0 16px}.hero,.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px;margin-bottom:14px}.score{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.score strong{font-size:34px}.pill{padding:5px 9px;border-radius:30px;font-size:11px;font-weight:bold;background:#fff1d6;color:#805500}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gate{border:1px solid var(--line);border-radius:10px;padding:13px}.gate h3{margin:0 0 4px;font-size:14px}.gate p{margin:4px 0;color:var(--muted);font-size:12px}.status{font-size:11px;font-weight:bold}.blocked{color:var(--red)}.local{color:var(--green)}.pending{color:var(--amber)}button{border:1px solid var(--line);background:white;padding:9px 12px;border-radius:8px;cursor:pointer;font-weight:bold}button.primary{background:var(--orange);color:white;border-color:var(--orange)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.checks label{display:flex;gap:8px;align-items:flex-start;margin:9px 0;font-size:12px}.checks input{margin-top:3px}pre,code{background:#f2f4f6;border-radius:6px;padding:2px 5px;overflow-wrap:anywhere}.notice{border-left:4px solid var(--amber);padding:10px 12px;background:#fff8e8;font-size:12px}table{width:100%;border-collapse:collapse;font-size:12px}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left}th{background:#f7f9fa}small,.muted{color:var(--muted)}#testLog{white-space:pre-wrap;background:#111c27;color:#d8e3ec;padding:12px;border-radius:9px;min-height:80px;font:12px/1.5 monospace}@media(max-width:720px){.grid{grid-template-columns:1fr}.score strong{font-size:28px}}
+</style></head><body>
+<header><h1>ARME · Level 10 Production Acceptance Gate</h1><p>V10 Engineering Release Control · India + USA · One product master · Evidence-based acceptance</p></header>
+<main>
+<section class="hero"><div class="score"><div><small>RELEASE STATUS</small><br><strong id="releaseStatus">NOT ACCEPTED</strong></div><div><small>GATES PASSED</small><br><strong id="gateCount">0 / 10</strong></div><span class="pill">LEVEL 10 CLAIM LOCKED</span></div>
+<p class="notice">A dashboard checkbox is not proof of a connected integration. Level 10 can be accepted only after live provider tests, end-to-end command tests, security review and signed production QA evidence. This static package cannot connect accounts or create credentials on its own.</p>
+<div class="actions"><button class="primary" id="runLocal">Run local package checks</button><button id="exportReport">Export acceptance report JSON</button><button id="resetChecks">Reset manual evidence</button><a href="index.html"><button>Back to ARME Studio</button></a></div></section>
+<section class="panel"><h2>1. Engineering integration gates</h2><p class="muted">Current implementation status is shown separately from future live connection requirements.</p><div class="grid" id="gates"></div></section>
+<section class="panel"><h2>2. Production acceptance evidence</h2><p class="muted">Mark a gate complete only after the test is actually performed and evidence is attached to your release record.</p><div class="checks" id="manualChecks"></div></section>
+<section class="panel"><h2>3. Automated local checks</h2><table><thead><tr><th>Test</th><th>Result</th><th>Meaning</th></tr></thead><tbody id="testRows"><tr><td colspan="3">Run local package checks.</td></tr></tbody></table><div id="testLog">Waiting for test run…</div></section>
+<section class="panel"><h2>4. End-to-end command test matrix</h2><table><thead><tr><th>Command group</th><th>Required positive test</th><th>Required failure test</th></tr></thead><tbody>
+<tr><td>Product selection</td><td>SKU resolves to exact product + original asset</td><td>Unknown SKU is blocked</td></tr><tr><td>India / USA routing</td><td>Market, language and platform match selection</td><td>Unsupported market/platform combination is blocked</td></tr><tr><td>Poster / Image</td><td>Export dimensions and source-image lock verified</td><td>Unverified source asset blocks final export</td></tr><tr><td>Video / Motion</td><td>Output codec, duration and ratio verified</td><td>Unsupported codec or missing media reports error</td></tr><tr><td>3D / CAD / CGI / VFX</td><td>Verified GLB/CAD asset renders against reference</td><td>Missing or invalid model blocks geometry claims</td></tr><tr><td>Publishing</td><td>Authorized test account publishes a private/test item</td><td>Expired/revoked token is safely handled</td></tr><tr><td>Analytics</td><td>Live API metrics reconcile with platform source</td><td>Rate limit / unavailable API produces retryable error</td></tr><tr><td>Security / approval</td><td>RBAC, audit trail and approval enforcement verified</td><td>Unauthorized action and secret exposure tests fail safely</td></tr>
+</tbody></table></section>
+<section class="panel"><h2>5. Release decision</h2><p id="decision" class="notice">Level 10 release is blocked until all required integrations and evidence gates pass.</p><p class="muted">Local checks validate package structure only. They do not certify third-party APIs, CAD rendering quality, social account access, security posture or production performance.</p></section>
+</main>
+<script>
+const gates=[
+{id:"aiImage",name:"AI Image Generation",state:"NOT CONNECTED",detail:"Provider API, secure server proxy, model/version selection, image-reference tests and usage limits required."},
+{id:"aiVideo",name:"AI Video Generation",state:"NOT CONNECTED",detail:"Image/text-to-video provider, job polling, failure recovery, output download and content-rights checks required."},
+{id:"cad",name:"3D CAD / CGI / VFX",state:"LOCAL ASSET PREVIEW ONLY",detail:"GLB/GLTF preview and job brief exist. Production CAD import, Blender/Unreal render workers and render QA required."},
+{id:"publishing",name:"Social Publishing",state:"LOCAL PLANNER ONLY",detail:"Campaign queue/export exists. Official platform OAuth, permissions, publish endpoint and test-account proof required."},
+{id:"analytics",name:"Analytics",state:"CSV IMPORT ONLY",detail:"CSV analysis exists. Live authorized platform APIs, attribution and metric reconciliation required."},
+{id:"security",name:"Enterprise Security",state:"NOT PRODUCTION READY",detail:"Static browser app is not an enterprise backend. Server auth/RBAC, secrets vault, encrypted storage and immutable audit logs required."},
+{id:"orchestration",name:"Command Orchestration",state:"LOCAL ROUTING FOUNDATION",detail:"Universal filter and local routing exist. Durable job queue, server orchestration, retries, idempotency and observability required."},
+{id:"qa",name:"Product QA & Release",state:"LOCAL RULE-BASED QA",detail:"Local checks exist. Evidence-backed E2E suite, signed approval, CI release gate and production monitoring required."}
+];
+const required=[
+["source","Original product source and SKU matching verified on representative products"],
+["market","India and USA routing tested on each supported platform"],
+["visual","Poster/image/video exports checked for product fidelity and format"],
+["cadtest","CAD/3D/CGI output reviewed against verified source geometry"],
+["publish","Authorized test publishing and revoke-token test completed"],
+["analytics","Live analytics reconciled against platform source"],
+["securitytest","Independent security review, RBAC and secret-handling tests passed"],
+["e2e","All command workflows passed end-to-end positive and negative tests"],
+["performance","Load, backup/restore, failure recovery and monitoring tests passed"],
+["approval","Release owner signed the production acceptance record"]
+];
+const $=id=>document.getElementById(id);
+const state=()=>{try{return JSON.parse(localStorage.getItem("arme_level10_manual_evidence")||"{}")}catch{return {}}};
+function save(x){localStorage.setItem("arme_level10_manual_evidence",JSON.stringify(x));render()}
+function render(){
+ $("gates").innerHTML=gates.map(g=>`<div class="gate"><h3>${g.name}</h3><div class="status blocked">${g.state}</div><p>${g.detail}</p></div>`).join("");
+ const st=state();$("manualChecks").innerHTML=required.map(([id,label])=>`<label><input type="checkbox" data-id="${id}" ${st[id]?"checked":""}><span>${label}</span></label>`).join("");
+ document.querySelectorAll("#manualChecks input").forEach(c=>c.addEventListener("change",()=>{const n=state();n[c.dataset.id]=c.checked;save(n)}));
+ const n=required.filter(x=>st[x[0]]).length;$("gateCount").textContent=n+" / "+required.length;
+ $("releaseStatus").textContent="NOT ACCEPTED";
+ $("decision").textContent=n===required.length?"Manual evidence checklist marked complete. Level 10 still BLOCKED until every live integration has independently verified test evidence and production QA sign-off.":"Level 10 release is blocked. "+(required.length-n)+" evidence items remain unchecked; live integrations are also not connected.";
+}
+let manifest=null;
+async function getManifest(){if(manifest)return manifest;manifest=await (await fetch("ARME_V9_FILE_MANIFEST.json")).json();return manifest}
+async function getText(f){return await (await fetch(f)).text()}
+async function validJSON(f){try{JSON.parse(await getText(f));return true}catch{return false}}
+async function run(){
+ const m=await getManifest(),files=m.files||[],rows=[],logs=[];let pass=0,fail=0;
+ const add=(n,ok,d)=>{rows.push(`<tr><td>${n}</td><td><b>${ok?"PASS":"FAIL"}</b></td><td>${d}</td></tr>`);logs.push((ok?"PASS ":"FAIL ")+n+" — "+d);ok?pass++:fail++};
+ add("Main index exists",files.includes("index.html"),"index.html is present in package root");
+ add("Universal filter JSON valid",await validJSON("ARME_UNIVERSAL_ADVANCED_FILTER_V7.json"),"JSON parse check");
+ add("Command configuration JSON valid",await validJSON("ARME_SOCIAL_PROMPT_COMMAND_V7.json"),"JSON parse check");
+ add("Engineering module JSON valid",await validJSON("ARME_ENGINEERING_MODULES_V8.json"),"JSON parse check");
+ const imgs=files.filter(x=>/^product-images\//.test(x));add("Product image assets",imgs.length>=100,imgs.length+" files found in product-images/");
+ const html=await getText("index.html");
+ add("3D engineering module UI",/engineeringHub/.test(html),"Module markup detected; live render backend is not tested");
+ add("Publishing module UI",/publishingHub/.test(html),"Module markup detected; platform API is not tested");
+ add("Governance module UI",/governanceHub/.test(html),"Module markup detected; production security is not tested");
+ add("Acceptance test definitions",required.length===10,"10 manual evidence gates defined");
+ $("testRows").innerHTML=rows.join("");$("testLog").textContent=logs.join("\n")+`\n\nSummary: ${pass} passed, ${fail} failed. These are local package checks, not Level 10 certification.`;
+}
+$("runLocal").onclick=run;
+$("exportReport").onclick=()=>{const report={standard:"ARME_LEVEL10_ACCEPTANCE_V1",generatedAt:new Date().toISOString(),releaseDecision:"NOT_ACCEPTED",manualEvidence:state(),requiredEvidence:required.map(x=>({id:x[0],description:x[1]})),integrationGates:gates,disclaimer:"Browser-local checklist is not proof of live integration or production QA. Level 10 must remain blocked until independently evidenced."};const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:"application/json"}));a.download="ARME_LEVEL10_ACCEPTANCE_REPORT.json";a.click();URL.revokeObjectURL(a.href)};
+$("resetChecks").onclick=()=>{if(confirm("Reset all locally stored evidence checkboxes?")){localStorage.removeItem("arme_level10_manual_evidence");render()}};
+render();
+</script></body></html>

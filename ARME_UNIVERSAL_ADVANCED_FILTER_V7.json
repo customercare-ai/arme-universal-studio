@@ -1,0 +1,359 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema": "ARME.UniversalAdvancedFilter.v1.1",
+  "package": "ARME Universal Advanced Creative & Product Engineering Studio V7",
+  "version": "7.1.0",
+  "activation_command": "ACTIVATE_ARME_UNIVERSAL_ADVANCED_STUDIO_V7",
+  "standard_policy": {
+    "single_universal_filter": true,
+    "applies_to": [
+      "product_master",
+      "poster",
+      "image",
+      "carousel",
+      "video",
+      "reels_shorts",
+      "motion_graphics",
+      "3d_cad",
+      "cgi_vfx",
+      "marketing",
+      "publishing",
+      "analytics",
+      "automation"
+    ],
+    "category_and_subcategory_separate": true,
+    "group_field": false,
+    "brand": "ARME",
+    "manufacturer": "Gupta Industries",
+    "unknown_fields": "Omit or mark Not verified",
+    "original_product_identity_lock": true,
+    "final_publish_requires_human_approval": true
+  },
+  "filter_dimensions": [
+    {
+      "id": "market",
+      "label": "Market / Region",
+      "type": "enum",
+      "values": [
+        "India",
+        "USA",
+        "Global"
+      ],
+      "default": "India",
+      "affects": [
+        "language",
+        "copy",
+        "market_context",
+        "campaign",
+        "platform_rules"
+      ]
+    },
+    {
+      "id": "language",
+      "label": "Language",
+      "type": "enum",
+      "values": [
+        "Auto",
+        "English (India)",
+        "Hindi + English",
+        "English (US)"
+      ],
+      "default": "Auto"
+    },
+    {
+      "id": "platform",
+      "label": "Platform",
+      "type": "enum",
+      "values": [
+        "Instagram",
+        "Facebook",
+        "YouTube",
+        "LinkedIn",
+        "Website",
+        "Multi-platform"
+      ],
+      "default": "Instagram"
+    },
+    {
+      "id": "deliverable",
+      "label": "Content / Deliverable",
+      "type": "enum",
+      "values": [
+        "Poster / Static Creative",
+        "Product Image",
+        "Carousel",
+        "Reel / Short Video",
+        "Long-form Video",
+        "Motion Graphics",
+        "3D Product Animation",
+        "CGI / VFX Commercial",
+        "Complete Campaign Pack"
+      ],
+      "default": "Poster / Static Creative"
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering Pipeline",
+      "type": "enum",
+      "values": [
+        "Auto · Route by deliverable",
+        "Graphic / Creative Design",
+        "Generative AI Image",
+        "Video / Motion",
+        "3D CAD / Product Engineering",
+        "CGI / VFX / Compositing",
+        "Marketing / Automation",
+        "Full Multi-Engine Pipeline"
+      ],
+      "default": "Auto · Route by deliverable"
+    },
+    {
+      "id": "quality",
+      "label": "Quality / Production Tier",
+      "type": "enum",
+      "values": [
+        "Ultra Premium · Master",
+        "Professional",
+        "Advanced",
+        "Campaign / Broadcast Ready",
+        "Print / High Resolution"
+      ],
+      "default": "Ultra Premium · Master"
+    },
+    {
+      "id": "ratio",
+      "label": "Output Ratio",
+      "type": "enum",
+      "values": [
+        "Auto",
+        "4:5",
+        "9:16",
+        "1:1",
+        "16:9",
+        "Custom / Preserve Source"
+      ],
+      "default": "Auto"
+    },
+    {
+      "id": "duration",
+      "label": "Video Duration",
+      "type": "enum",
+      "values": [
+        "Auto",
+        "10 seconds",
+        "15 seconds",
+        "20 seconds",
+        "30 seconds",
+        "60 seconds",
+        "90 seconds"
+      ],
+      "default": "Auto"
+    },
+    {
+      "id": "assetVerification",
+      "label": "Asset Verification",
+      "type": "enum",
+      "values": [
+        "Verified original product photo",
+        "Approved uploaded reference",
+        "Verified CAD / 3D model",
+        "Real multi-angle photos",
+        "Asset not verified · block final export"
+      ],
+      "default": "Verified original product photo"
+    },
+    {
+      "id": "audience",
+      "label": "Audience",
+      "type": "enum",
+      "values": [
+        "B2B Importers / Distributors",
+        "Architects / Interior Designers",
+        "Hardware Wholesalers / Retailers",
+        "Builders / Contractors",
+        "General Brand Awareness"
+      ],
+      "default": "B2B Importers / Distributors"
+    },
+    {
+      "id": "approval",
+      "label": "Approval Gate",
+      "type": "enum",
+      "values": [
+        "Mandatory human approval",
+        "Draft only · no publishing",
+        "Approved for export"
+      ],
+      "default": "Mandatory human approval"
+    },
+    {
+      "id": "tone",
+      "label": "Output Language Tone",
+      "type": "enum",
+      "values": [
+        "Premium Professional",
+        "Technical / Specification-led",
+        "Corporate / B2B",
+        "Minimal Editorial",
+        "Promotional / Campaign"
+      ],
+      "default": "Premium Professional"
+    }
+  ],
+  "product_master_filters": {
+    "brand": "ARME",
+    "manufacturer": "Gupta Industries",
+    "identity_fields": [
+      "productCode",
+      "internalSku",
+      "mainCategory",
+      "category",
+      "subcategory",
+      "productType",
+      "variant",
+      "material",
+      "finish",
+      "bodyColour",
+      "size",
+      "dimensions",
+      "assetId"
+    ],
+    "taxonomy": {
+      "mainCategory": "required when known",
+      "category": "distinct from subcategory",
+      "subcategory": "distinct from category",
+      "group": "prohibited"
+    },
+    "materials": [
+      "Zinc Alloy",
+      "Stainless Steel (SS)",
+      "Plastic",
+      "Aluminium",
+      "Mild Steel",
+      "Brass"
+    ],
+    "bodyColours": [
+      "Black",
+      "Silver Gray",
+      "Brown",
+      "Wood Yellow",
+      "Antique (Antiq)"
+    ],
+    "finishes": [
+      "SS",
+      "Antique (Antiq)",
+      "Black Silver",
+      "Black Gold",
+      "MAB",
+      "MRG",
+      "Black",
+      "Gold",
+      "Rose Gold"
+    ],
+    "unverified_values": "Never auto-fill or infer; use Not verified"
+  },
+  "routing": {
+    "poster": [
+      "product_master",
+      "asset_verification",
+      "market",
+      "platform",
+      "graphic_design",
+      "image_generation_if_enabled",
+      "brand_qa",
+      "human_approval",
+      "export"
+    ],
+    "video": [
+      "product_master",
+      "asset_verification",
+      "market",
+      "platform",
+      "video_motion",
+      "audio_subtitles_if_enabled",
+      "brand_qa",
+      "human_approval",
+      "render_export"
+    ],
+    "3d_cad": [
+      "product_master",
+      "verified_cad_asset_required",
+      "geometry_validation",
+      "material_validation",
+      "rendering",
+      "brand_qa",
+      "human_approval"
+    ],
+    "cgi_vfx": [
+      "product_master",
+      "asset_verification",
+      "environment_lighting_compositing",
+      "geometry_lock",
+      "brand_qa",
+      "human_approval"
+    ],
+    "campaign": [
+      "market_strategy",
+      "platform_variants",
+      "poster_video_copy",
+      "localization",
+      "qa",
+      "approval",
+      "publishing_integration",
+      "analytics"
+    ]
+  },
+  "quality_gates": [
+    "Product code and SKU match selected product",
+    "Original product image or verified CAD asset is linked",
+    "No geometry, proportions, holes, edges, components, finish or colour changes without authorized CAD workflow",
+    "No invented dimensions, material, finish, certification, warranty, tests, performance, price, stock, delivery or compatibility",
+    "Category and Subcategory remain separate; Group is excluded",
+    "Market, language and platform match active universal filter",
+    "Output ratio and duration match selected format",
+    "Spelling, logo, contrast, safe margins and resolution checked",
+    "Human approval before publication",
+    "All errors and asset versions logged",
+    "A product must be selected before poster/video rendering",
+    "External engines must report connected/healthy status before being marked operational",
+    "Manual human review is not equivalent to automated pixel-level product identity verification"
+  ],
+  "integrations_required_for_full_level_10": [
+    "AI image generation API",
+    "AI video generation API",
+    "3D/CAD pipeline such as Blender and supported CAD import",
+    "CGI/VFX rendering infrastructure",
+    "Storage and database",
+    "Social publishing APIs with account authorization",
+    "Analytics integrations",
+    "Workflow queue and audit logging"
+  ],
+  "capability_disclosure": {
+    "local_canvas_poster": "Available from V6 and retained in V7",
+    "local_motion_poster": "Available from V6 and retained in V7; browser-supported WebM output",
+    "cloud_ai_image_video": "Requires connected external provider/API; not included as an active service in this offline package",
+    "true_3d_geometry": "Requires verified CAD/3D model or genuine multi-angle source assets",
+    "social_publishing": "Requires platform API integration and account authorization"
+  },
+  "execution_model": {
+    "local_active": [
+      "product_catalogue",
+      "product_filters",
+      "sku_generation",
+      "poster_canvas_png_jpg",
+      "motion_poster_webm",
+      "prompt_generation",
+      "caption_and_run_sheet"
+    ],
+    "configuration_or_prompt_only": [
+      "ai_image_generation",
+      "ai_video_generation",
+      "3d_cad",
+      "cgi_vfx",
+      "social_publishing",
+      "analytics",
+      "full_campaign_orchestration"
+    ],
+    "rule": "A selected deliverable resolves to a declared route; if its engine is not connected, show integration-required status and never claim execution."
+  }
+}

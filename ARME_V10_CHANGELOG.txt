@@ -1,0 +1,28 @@
+ARME UNIVERSAL ADVANCED STUDIO V10 — PRODUCT IDENTITY SYNCHRONIZATION
+
+Core change:
+- The filtered product catalogue is now the source of truth for the active product.
+- When the active product is excluded by category, subcategory, material, size, finish, variant, search or SKU filters, the Studio automatically selects the first matching product.
+- If no product matches, the active selection is cleared and creative generation cannot proceed from stale product details.
+- Universal Filter summary displays the active product code and hierarchy.
+- Poster generation checks that the selected product has not changed during asynchronous image loading.
+- Poster export is blocked when the active product identity differs from the rendered product.
+- Video preparation checks the selected product before recording; if product selection changes during recording, the resulting video is discarded rather than saved with a stale identity.
+- SKU filter controls now refresh the full Studio context, not only the catalogue cards.
+- Filter listeners use direct event handlers to avoid accumulating duplicate listeners after repeated renders.
+
+Protected data rules:
+- Original catalogue product photos remain unchanged.
+- Product geometry, finish, colour and visible components are not fabricated.
+- Unknown product specifications remain unverified.
+
+Testing:
+- Inline JavaScript syntax check.
+- Package integrity and JSON parsing tests.
+- Product image count check.
+- V10 product identity synchronization and generation-guard assertions.
+
+Limitations:
+- This is local browser-side synchronization and validation, not a multi-user server lock.
+- Third-party AI, CAD rendering, social publishing, server authentication and live analytics remain external integrations.
+- Level 10 remains acceptance-gated; no independent certification is claimed.

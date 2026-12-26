@@ -1,0 +1,10 @@
+ARME V7.1 CHANGELOG
+===================
+- Audited every visible module against actual source implementation.
+- Added explicit route resolution for selected deliverable.
+- Added dashboard module status disclosure: local active vs integration required.
+- Added selected-product guard for actual poster/video generation.
+- Corrected universal filter scope language; it is context/routing metadata, not a full distributed orchestrator.
+- Updated Universal Filter and Social Command JSON to 7.1.0.
+- Preserved V7/V6 local features and original product-image assets.
+- Added detailed functional audit report and GitHub README.

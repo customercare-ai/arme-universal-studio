@@ -1,0 +1,9 @@
+{
+  "name": "arme-universal-studio-final-master",
+  "version": "11.0.1",
+  "private": true,
+  "description": "Patched consolidated ARME master studio with corrected active-product and filter UI synchronization",
+  "scripts": {
+    "test": "node tests/package.test.js && node tests/final-master.test.js"
+  }
+}

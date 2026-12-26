@@ -1,0 +1,105 @@
+{
+  "schema": "ARME.BackgroundContrastProfiles.v1",
+  "principle": "Contrast First. Product Always.",
+  "profiles": [
+    {
+      "category_hint": "Iron / Black Mortice Handle",
+      "backgrounds": [
+        "Warm Ivory",
+        "Sandstone",
+        "Pale Concrete"
+      ],
+      "avoid": [
+        "Black-on-black",
+        "dark charcoal that hides silhouette"
+      ],
+      "style": "Modern Industrial Luxury"
+    },
+    {
+      "category_hint": "Stainless Steel Handle",
+      "backgrounds": [
+        "Deep Navy",
+        "Slate Blue",
+        "Charcoal"
+      ],
+      "avoid": [
+        "bright silver background with no edge separation"
+      ],
+      "style": "Contemporary Architectural Studio"
+    },
+    {
+      "category_hint": "Brass / Antique Handle",
+      "backgrounds": [
+        "Muted Teal",
+        "Deep Green",
+        "Neutral Stone"
+      ],
+      "avoid": [
+        "gold-on-gold",
+        "yellow background blending with brass"
+      ],
+      "style": "Heritage Contemporary Luxury"
+    },
+    {
+      "category_hint": "Mortice Lock Body",
+      "backgrounds": [
+        "Ice Grey",
+        "Pale Blue",
+        "Light Cement"
+      ],
+      "avoid": [
+        "busy mechanical-looking props"
+      ],
+      "style": "Technical Engineering Premium"
+    },
+    {
+      "category_hint": "Cylinder",
+      "backgrounds": [
+        "Burgundy",
+        "Graphite",
+        "Pale Stone"
+      ],
+      "avoid": [
+        "backgrounds that hide cylindrical outline"
+      ],
+      "style": "Precision Minimal Technical Luxury"
+    },
+    {
+      "category_hint": "Pull Handle",
+      "backgrounds": [
+        "Terracotta",
+        "Muted Olive",
+        "Warm Concrete"
+      ],
+      "avoid": [
+        "cropping the full length"
+      ],
+      "style": "Architectural Editorial"
+    },
+    {
+      "category_hint": "Baby Latch / Latch Lock",
+      "backgrounds": [
+        "Warm White",
+        "Pale Grey",
+        "Soft Stone"
+      ],
+      "avoid": [
+        "oversized props and clutter"
+      ],
+      "style": "Compact Precision"
+    },
+    {
+      "category_hint": "Door Lock",
+      "backgrounds": [
+        "Warm Concrete",
+        "Slate Blue",
+        "Ivory"
+      ],
+      "avoid": [
+        "unverified door installation"
+      ],
+      "style": "Bold Architectural"
+    }
+  ],
+  "selection_note": "Choose only after inspecting the exact original product image, finish and silhouette."
+}

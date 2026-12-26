@@ -1,0 +1,11 @@
+V5 CHANGELOG
+- Upgraded V4 social/product studio to a contrast-first creative direction.
+- Added product-aware background profile, contrast treatment and 3D/CGI/VFX treatment controls.
+- Poster prompt now explicitly requests strong tonal separation, silhouette clarity, negative space, mobile readability and product authenticity.
+- Added category-specific background guidance for iron, stainless steel, brass/antique, lock bodies, cylinders, pull handles and neutral architectural layouts.
+- Corrected Video Prompt Copy action to use the exact 900-character validator rather than truncating at 900.
+- Replaced repetitive exact900 filler with product-protection and visual-quality clauses.
+- Updated command policy schema to V5.
+- Added old phone-number warning and current company contact rule.
+- Preserved the existing 100 product images, product catalogue, taxonomy reference images and SKU policy.
+- Kept Group prohibited and Category/Subcategory distinct.

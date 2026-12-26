@@ -1,0 +1,125 @@
+{
+  "standard_id": "ARME-LEVEL10-ACCEPTANCE",
+  "version": "1.0.0",
+  "release_policy": {
+    "level_10_claim_allowed": false,
+    "reason": "Live integrations and production evidence have not been supplied or verified.",
+    "all_gates_required": true
+  },
+  "integration_gates": [
+    {
+      "id": "ai_image",
+      "name": "AI image generation",
+      "required_evidence": [
+        "provider selected",
+        "server-side API integration",
+        "reference-image fidelity test",
+        "error and rate-limit test",
+        "cost and usage controls"
+      ],
+      "current_status": "not_connected"
+    },
+    {
+      "id": "ai_video",
+      "name": "AI video generation",
+      "required_evidence": [
+        "provider selected",
+        "server-side API integration",
+        "job lifecycle test",
+        "download and codec validation",
+        "error recovery test"
+      ],
+      "current_status": "not_connected"
+    },
+    {
+      "id": "cad_cgi_vfx",
+      "name": "3D CAD CGI VFX",
+      "required_evidence": [
+        "verified CAD/GLB source",
+        "Blender or Unreal render worker",
+        "geometry comparison",
+        "render QA",
+        "failed-job recovery"
+      ],
+      "current_status": "local_asset_preview_only"
+    },
+    {
+      "id": "social_publish",
+      "name": "Social publishing",
+      "required_evidence": [
+        "official platform app",
+        "OAuth authorization",
+        "required scopes review",
+        "test-account publish",
+        "revocation and retry tests"
+      ],
+      "current_status": "local_planner_only"
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics",
+      "required_evidence": [
+        "authorized platform API",
+        "metric mapping",
+        "source reconciliation",
+        "rate-limit handling"
+      ],
+      "current_status": "csv_import_only"
+    },
+    {
+      "id": "security",
+      "name": "Enterprise security",
+      "required_evidence": [
+        "server authentication",
+        "RBAC",
+        "server-side secret vault",
+        "encrypted storage",
+        "immutable audit logs",
+        "backup restore",
+        "independent security test"
+      ],
+      "current_status": "not_production_ready"
+    },
+    {
+      "id": "orchestration",
+      "name": "Command orchestration",
+      "required_evidence": [
+        "durable queue",
+        "idempotency",
+        "retry and dead-letter handling",
+        "observability",
+        "job status API"
+      ],
+      "current_status": "local_routing_foundation"
+    },
+    {
+      "id": "product_qa",
+      "name": "Product QA",
+      "required_evidence": [
+        "SKU/source image matching",
+        "verified attributes",
+        "market/platform validation",
+        "automated visual checks",
+        "human approval record"
+      ],
+      "current_status": "local_rule_based_qa"
+    }
+  ],
+  "release_evidence": [
+    "all command groups pass positive and negative end-to-end tests",
+    "India and USA workflows pass on each supported platform",
+    "product identity and original asset fidelity verified",
+    "integration credentials are stored server-side only",
+    "security and performance testing signed off",
+    "backup and restore demonstrated",
+    "production monitoring and incident response configured",
+    "release owner signs final acceptance"
+  ],
+  "security_rules": [
+    "Never commit API keys, OAuth tokens, passwords or private certificates to GitHub.",
+    "Use server-side secrets manager and scoped OAuth permissions.",
+    "A static GitHub Pages site must not hold privileged credentials.",
+    "Manual checkboxes are not proof; attach dated test evidence and reviewer identity."
+  ],
+  "current_disclosure": "V8 provides local UI/workflows for 3D asset preview, campaign planning, CSV analytics and rule-based QA. It does not contain live AI provider, social publishing, production render or enterprise security connections."
+}

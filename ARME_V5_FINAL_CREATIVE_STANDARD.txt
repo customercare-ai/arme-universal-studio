@@ -1,0 +1,72 @@
+ARME ULTRA-PREMIUM CONTRAST-FIRST SOCIAL CREATIVE STUDIO — V5
+Manufacturer: Gupta Industries
+Brand: ARME
+Purpose: Create a premium, internationally credible architectural-hardware social identity.
+
+CORE PRINCIPLE
+Contrast First. Product Always.
+The product must separate clearly from its background. Never reuse one background for all products.
+Old Instagram posts are audit references only, not design templates to copy.
+
+CATEGORY ART DIRECTION
+1. Iron / black mortice handles: warm ivory, sandstone, pale concrete; modern industrial luxury.
+2. Stainless steel handles: deep navy, slate blue, charcoal; contemporary architectural studio.
+3. Brass / antique handles: muted teal, deep green, neutral stone; heritage contemporary luxury.
+4. Mortice lock bodies: ice grey, pale blue, light cement; technical engineering premium.
+5. Cylinders: burgundy, graphite, pale stone; precision minimal technical luxury.
+6. Pull handles: terracotta, muted olive, warm concrete; architectural editorial.
+7. Baby latch / latch lock: compact precision layout; clean neutral background.
+8. Door locks: bold architectural presentation; contrast selected from actual product appearance.
+
+BACKGROUND SELECTION
+These are starting palettes, not hard-coded final colours. Inspect the exact product image, actual colour, finish, shape and edge visibility before choosing. Never use dark background behind black product if the silhouette disappears. Never use gold-on-gold when the product loses definition.
+
+VISUAL QUALITY
+- Product is the hero and occupies enough space to read clearly on a phone.
+- Use negative space and clear typography hierarchy.
+- Maximum two font families.
+- Use natural contact shadows and controlled metal reflections.
+- Avoid crowded labels, thick decorative frames, fake 3D lettering and unnecessary badges.
+- ARME red is a restrained signature accent, not the compulsory background.
+- Keep logo artwork exact and unmodified.
+
+PRODUCT AUTHENTICITY LOCK
+Use supplied original photo as immutable hero.
+Do not redraw, redesign, recolour, deform, rotate into unseen views, add/remove holes, screws, edges, plates, levers or components.
+No AI-invented alternate angles.
+For genuine 3D turntable/exploded view, use verified CAD/3D model or real multi-angle photographs.
+3D, CGI, VFX and 2.5D may change the environment, background, lighting, camera or background layers only unless verified geometry is supplied.
+
+FACTUAL CLAIMS
+Only use verified model, material, size, finish, variant and category.
+No invented security rating, durability, long-life, premium quality certification, warranty, test result, price, stock, delivery, compatibility or performance claims.
+Unknown values must be omitted or marked Not verified in internal tools.
+
+BRAND / CONTACT
+Brand: ARME
+Manufacturer: Gupta Industries
+Current company phone: +91 89586 09582
+Old phone +91 97194 11877 must be flagged and not reused.
+Use only approved logo, website and email assets when supplied and confirmed.
+
+VIDEO
+Video command must be exactly 900 Unicode characters.
+Generation, normalization and copy actions must all validate exactly 900.
+Never truncate essential product-protection or truth rules to meet the count.
+
+INSTAGRAM FORMATS
+4:5 feed poster; 9:16 Reel/Story; 1:1 square; 16:9 landscape.
+Create hero, macro, architectural lifestyle, technical specification, collection, editorial, cinematic and carousel creative formats.
+Each category needs its own art direction; each product needs a distinct composition.
+
+TAXONOMY / SKU
+Product > Main Category > Subcategory > Product Type / Variant > Attributes.
+Group is prohibited everywhere.
+Keep Category and Subcategory separate.
+Master SKU format: ARME-CC-SC-MAT-MODEL-FIN-COL-VAR-SIZE.
+Use verified product facts only. Conflicts or unknown mappings remain TBC until catalogue verification.
+Do not apply category-wide size lists to an individual model without evidence.
+
+QUALITY GATE
+Before publish: verify product code, category, subcategory, material, finish, size, original photo, logo, contact, spelling, contrast, mobile crop, claims, caption, hashtags, audio rights and CTA.
+A 100/100 score is an acceptance target, not a guaranteed third-party rating, reach or sales result.

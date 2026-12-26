@@ -1,0 +1,9 @@
+V4 CHANGELOG
+1. Rebranded interface accent to ARME red and refined neutral palette.
+2. Renamed Social Studio as the Ultra-Premium Social Command Centre.
+3. Video command generation now normalizes to exactly 900 Unicode characters, including spaces.
+4. Added a manual “Normalize to exactly 900” action and live counter.
+5. Added comprehensive poster, reel, carousel, caption, hashtag and live production policy.
+6. Added consolidated taxonomy, attribute, SKU, title, image-integrity and platform rules.
+7. Added mandatory pre-publish quality gate and clear limitations.
+8. Preserved the V3 product master and original product-image files without product-photo edits.

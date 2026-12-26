@@ -1,0 +1,8 @@
+ARME V9 CHANGELOG
+=================
+- Preserved V8 app and original product-image assets.
+- Added dedicated Level 10 acceptance gate and strict release lock.
+- Added machine-readable acceptance standard and integration evidence requirements.
+- Added local browser package checks, Node.js tests and GitHub Actions workflow.
+- Added explicit security rules: no API secrets in static frontend or GitHub.
+- No external integrations are falsely marked connected; live AI, social, analytics, render and enterprise security still require backend/provider setup.

@@ -1,0 +1,11 @@
+ARME V8 CHANGELOG
+=================
+- Preserved the V7.1 catalogue, 100 original product images, Universal Advanced Filter, prompt generators, poster builder and motion-poster workflow.
+- Added local GLB/GLTF 3D model preview (requires network access for model-viewer component).
+- Added 3D asset manifest export.
+- Added CGI/VFX render-job JSON builder for Blender, Unreal Engine or external studio handoff.
+- Added local social campaign queue with JSON and ICS calendar export.
+- Added analytics CSV import, summary metrics and JSON export.
+- Added product-specific rule-based QA checks and local human approval/rejection actions.
+- Added browser-local audit log and enterprise security readiness report.
+- Explicitly marked direct social publishing, live analytics, render execution and production-grade enterprise security as not connected / backend required.

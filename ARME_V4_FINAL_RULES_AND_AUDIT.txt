@@ -1,0 +1,49 @@
+ARME ULTRA PREMIUM SOCIAL COMMAND CENTRE V4 — FINAL OPERATING STANDARD
+Gupta Industries | Brand: ARME | Release date: 26 December 2026
+
+MISSION
+Present ARME as a professional international architectural hardware manufacturer. Every product visual must remain faithful to the supplied original. Every poster, reel, caption, carousel and live presentation must use one consistent premium brand identity and verified product facts.
+
+1. PRODUCT TAXONOMY — APPROVED STRUCTURE
+Product > Main Category > Subcategory > Product Type / Variant > Attributes.
+Group is prohibited: do not create, display, filter, store, export or report a Group field. Main Category and Subcategory must remain separate. Product Type/Variant is a separate level, not a substitute for Subcategory.
+The supplied taxonomy infographic shows 3 main categories and 11 subcategories as a proposed structure. It is not sufficient evidence to assign every product. Use catalogue-confirmed mappings only; otherwise mark “Mapping Pending”.
+
+2. STANDARD ATTRIBUTE MASTER
+Material options: Zinc Alloy; Stainless Steel (SS); Plastic; Aluminium; Mild Steel; Brass.
+Body Colour options: Black; Silver Gray; Brown; Wood Yellow; Antique (Antiq).
+Finishing options: SS; Antique (Antiq); Black Silver; Black Gold; MAB; MRG; Black; Gold; Rose Gold.
+Mortice Handle size master: 40 × 125; 40 × 175; 45 × 125; 45 × 200; 50 × 125; 50 × 200; 50 × 250 mm.
+Euro Cylinder: 60, 70, 80, 100, 120 mm. Half Cylinder: 45, 55, 75, 85 mm. Mortice Baby Latch dimensions previously supplied include 75 mm, 70 mm, 45 × 85 mm, 60 × 85 mm and separately ambiguous dimensions 45 × 45.5, 45 × 46, 45 × 43 mm; preserve ambiguity and do not normalize without confirmation.
+Apply only relevant attributes to each subcategory. Never auto-assign all master sizes to every product.
+
+3. SKU AND TITLE POLICY
+SKU: ARME-CC-SC-MAT-MODEL-FIN-COL-VAR-SIZE. Approved short codes only. Brand is ARME. Model code must match the original catalogue. Unknown mapping = TBC and marketplace export blocked. No Group, price, discount, MOQ, tax, warranty, certification or SEO keyword in SKU.
+Product title: ARME + Material + Product Type + Model Number + Finish + Body Colour + Variant + Size. Omit unverified title elements rather than inventing them.
+
+4. PRODUCT IMAGE INTEGRITY
+Use exact supplied product photographs. Preserve shape, proportions, holes, edges, hardware, finish, colour and all visible components. Do not redraw, recolour, retouch away details, add/remove parts, fabricate a reverse view, or claim a generated 3D turntable is exact from one flat photo. Background, lighting, shadows, typography and decorative environment may change. For genuine 360° rotation require real multi-angle photographs or a verified 3D model. Every product image must be mapped to an exact product code and visually approved; filename matching alone is not proof.
+
+5. SOCIAL CREATIVE OUTPUTS
+Poster: premium 4:5 feed default; also 1:1, 9:16 and 16:9. Product hero dominates; clear headline; limited verified facts; ARME logo exact; restrained red accent; warm white/ivory/stone/charcoal architectural background; natural contact shadows; strong contrast.
+Reels/video: 9:16 default. Generate hook, scene-by-scene shot list, camera direction, on-screen text, voice-over, subtitle guidance, sound direction and CTA. Use only supplied footage/photos; no fabricated product motion or operation.
+Video command: exactly 900 characters including spaces and punctuation. Counter must show 900/900 before copying. The generator must normalize after generation and after manual edits.
+Carousel: 5-slide product story or 7-slide detailed product sequence; each slide has one purpose, concise copy, consistent brand layout and safe margins.
+Caption: product code/category opening, factual one-line description, only verified material/size/finish, B2B enquiry CTA.
+Hashtags: lowercase, relevant, niche/category/buyer-intent/brand mix; Instagram starting range 5–12; never promise virality or use unrelated trending tags.
+Live: opening, product identity, original photo/video angles, verified specs, real demonstration only, buyer Q&A, catalogue/enquiry close. Host must say “I will confirm” when a fact is unknown.
+
+6. BRAND IDENTITY
+Brand text: ARME. Manufacturer: Gupta Industries. Use exact official logo only. Palette: ARME red as signature accent, warm white/ivory, charcoal and neutral metallic tones. Typography: maximum two highly legible font families. Use consistent margins, alignment, hierarchy and whitespace. Avoid loud gradients, excessive glow, fake HDR, crowded text, generic stock hardware, dark backgrounds that swallow black/iron products, and decorative effects over product details.
+
+7. PLATFORM / SOCIAL RULES
+Instagram feed 4:5; Reels/Stories 9:16. Keep logo and critical text within safe margins. Add subtitles to spoken videos. Check crop and legibility on a phone. Use only owned/licensed audio, footage and fonts. No purchased followers, spam DMs, engagement pods, misleading hashtags or false claims. Reply professionally to genuine B2B enquiries.
+
+8. FINAL PRE-PUBLISH AUDIT
+A. Product code exact. B. Main Category/Subcategory correct. C. SKU valid or marked TBC and blocked. D. Original image visually matches product. E. Specs verified. F. Logo exact. G. Spelling and language correct. H. Contrast and mobile readability pass. I. Layout and safe margins pass. J. CTA and platform ratio correct. K. Video prompt exactly 900 characters. L. No unsupported claims. Any fail = do not publish.
+
+9. DATA / RELEASE LIMITATIONS
+This package is a local browser studio. It does not publish or schedule to Instagram, Meta or other platforms, does not provide live engagement analytics, and does not create a cloud multi-user database. Export and back up product JSON regularly. Marketplace exports require separate current schema validation.
+
+10. RELEASE STATUS
+V4 includes the updated command policy and exact-900 video prompt normalization. Product-specific image mapping, catalogue verification and platform publishing integration remain approval tasks; do not label unverified records as fully verified.

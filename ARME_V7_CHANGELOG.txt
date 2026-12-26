@@ -1,0 +1,10 @@
+ARME V7 CHANGELOG
+=================
+- V7 built on V6 FINAL; retained all V6 features and source images.
+- Added one Universal Advanced Filter for every creative/product/marketing engineering module.
+- Added market, language, platform, deliverable, engineering pipeline, quality, ratio, duration, asset verification, audience, approval and tone controls.
+- Shared filter context is injected into Poster Prompt and Video Prompt.
+- Ratio/language/duration selections synchronize with existing creative controls.
+- Final poster/video export can be blocked when asset verification is explicitly set to unverified.
+- Added GitHub-ready README, universal filter JSON and package inventory.
+- No external AI generation or publishing APIs are falsely represented as active.

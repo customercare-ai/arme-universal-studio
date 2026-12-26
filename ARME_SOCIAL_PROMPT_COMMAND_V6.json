@@ -1,0 +1,457 @@
+{
+  "schema": "ARME.SocialCreativeCommand.v6",
+  "package": "ARME Ultra-Premium Contrast Creative Studio V6 — Actual Poster & Video Workflow",
+  "version": "6.0",
+  "activation_command": "ACTIVATE_ARME_ULTRA_PREMIUM_SOCIAL_STUDIO_V6",
+  "activation_prompt": "Operate as ARME's contrast-first, product-authentic social creative studio for Gupta Industries. Create category-specific premium posters, reels, video prompts, captions, hashtags, carousels and live run sheets. Use the exact supplied original product photo as immutable hero. Product shape, proportions, holes, edges, hardware, finish, colour and every visible detail must remain unchanged. Select background by actual product material, colour, silhouette and category so the product visibly separates from the background. Do not copy old Instagram templates. Use distinct creative direction for each category. 3D, CGI, VFX and 2.5D may affect environment, lighting, shadows, camera or background layers only unless a verified CAD/3D model is supplied. Never invent facts.",
+  "brand_rules": {
+    "brand_name": "ARME",
+    "manufacturer": "Gupta Industries",
+    "product_visual_rule": "Preserve the supplied original product photograph exactly: geometry, proportions, holes, edges, components, finish and colour.",
+    "visual_effects": "3D, VFX, reflections, particles, cinematic lighting and backgrounds may enhance presentation only; never create unseen product geometry or components.",
+    "unknown_fields": "Omit or mark not verified. Never infer dimensions, material, finish, colour, weight, warranty, certification, test results, performance, compatibility, price or stock."
+  },
+  "poster_presets": [
+    {
+      "name": "Premium Luxury Product Poster",
+      "ratio": "4:5",
+      "direction": "Photorealistic premium studio, light architectural background, crisp product contrast, natural metal reflections, refined typography."
+    },
+    {
+      "name": "Ultra Premium 3D Product Showcase",
+      "ratio": "4:5",
+      "direction": "Product-photo hero with dimensional stage, realistic shadows and controlled depth; do not alter product geometry."
+    },
+    {
+      "name": "VFX Cinematic Metal Reveal",
+      "ratio": "9:16",
+      "direction": "Cinematic light sweep, subtle particles and metal reflections around the unchanged original product."
+    },
+    {
+      "name": "Minimal Clean Studio Poster",
+      "ratio": "1:1",
+      "direction": "Bright neutral studio, simple hierarchy, ample whitespace, original product prominent."
+    },
+    {
+      "name": "Architectural Lifestyle Poster",
+      "ratio": "4:5",
+      "direction": "Premium door/interior context with product clearly visible; do not imply unverified compatibility."
+    },
+    {
+      "name": "Technical Product Feature Poster",
+      "ratio": "4:5",
+      "direction": "Clean technical layout using only verified labels and supplied product details."
+    },
+    {
+      "name": "Product Range / Collection Poster",
+      "ratio": "1:1",
+      "direction": "Use only separately supplied original product photos; do not generate missing models."
+    },
+    {
+      "name": "B2B Export / Manufacturer Poster",
+      "ratio": "4:5",
+      "direction": "Professional manufacturer presentation with enquiry CTA, no unsupported export claims."
+    },
+    {
+      "name": "Product Detail Carousel Cover",
+      "ratio": "4:5",
+      "direction": "Clear cover design for a multi-slide product detail carousel."
+    }
+  ],
+  "platform_guidance": {
+    "instagram": {
+      "preferred_ratios": [
+        "4:5",
+        "1:1",
+        "9:16"
+      ],
+      "feed_rule": "Use 4:5 for product feed; keep all critical text/logo within safe margins; use 9:16 for Reels/Stories.",
+      "hashtags": "Use 5–12 highly relevant lowercase hashtags as a starting point; avoid unrelated trending tags and repetition. No reach guarantee."
+    },
+    "facebook": {
+      "preferred_ratios": [
+        "1:1",
+        "4:5",
+        "16:9"
+      ],
+      "hashtags": "Use 3–6 relevant lowercase hashtags; keep caption conversational and enquiry-focused."
+    },
+    "linkedin": {
+      "preferred_ratios": [
+        "1:1",
+        "4:5"
+      ],
+      "hashtags": "Use 3–5 professional lowercase hashtags; focus on manufacturer, industry and B2B buyers."
+    },
+    "whatsapp_status": {
+      "preferred_ratios": [
+        "9:16"
+      ],
+      "hashtags": "Hashtags optional; use a short direct enquiry CTA."
+    }
+  },
+  "hashtag_bank_lowercase": [
+    "#arme",
+    "#guptaindustries",
+    "#doorhardware",
+    "#doorlocks",
+    "#architecturalhardware",
+    "#doorsecurity",
+    "#buildershardware",
+    "#hardwaremanufacturer",
+    "#indianmanufacturer",
+    "#constructionindia",
+    "#interiordesign",
+    "#b2bproducts",
+    "#mortiselock",
+    "#mortisehandle",
+    "#doorhandle",
+    "#lockmanufacturer"
+  ],
+  "hashtag_policy": "Do not promise viral reach or guaranteed non-follower reach. Select tags that accurately describe the product, category, buyer and market. Avoid unrelated trending tags, spam repetition and misleading claims. Keep every hashtag lowercase.",
+  "caption_template": {
+    "structure": [
+      "product code or short headline",
+      "one concise product/category introduction",
+      "verified material/size/finish only when present",
+      "clear B2B enquiry CTA",
+      "platform-appropriate lowercase hashtags"
+    ],
+    "tone": "Premium, clear, factual, concise and professional."
+  },
+  "live_showcase_template": {
+    "sequence": [
+      "welcome and identify Gupta Industries / ARME",
+      "show product code and category",
+      "show original front, side, back and close-up views where available",
+      "state only verified specifications",
+      "demonstrate only genuine available product functions",
+      "answer buyer questions without guessing",
+      "close with catalogue or business enquiry CTA"
+    ],
+    "host_safety": "Do not promise fitment, performance, stock, price, warranty, certification, delivery or test results unless officially verified."
+  },
+  "manual_editing": {
+    "poster_prompt": true,
+    "caption_and_hashtags": true,
+    "live_run_sheet": true,
+    "instruction": "Generated text is a starting draft. User may edit all fields manually before copying or publishing."
+  },
+  "output_rules": {
+    "poster_prompt": "Return a detailed image-generation prompt suitable for the selected ratio and preset.",
+    "caption": "Return a platform-specific caption and lowercase hashtags.",
+    "live_script": "Return a practical host run sheet with timings and verified product facts only."
+  },
+  "publishing_note": "Studio creates prompts and local drafts. It does not itself publish or schedule to Instagram/Meta. Review and upload through the official platform or approved scheduler.",
+  "product_master_rules": {
+    "group_field": "Removed. Never create, export, filter, or display Group.",
+    "hierarchy": "Product > Main Category > Subcategory > Product Type / Variant > Attributes.",
+    "sku_format": "ARME-CC-SC-MAT-MODEL-FIN-COL-VAR-SIZE",
+    "sku_policy": [
+      "Brand code is ARME.",
+      "Use approved category, subcategory, material, finish, body-colour and variant code dictionaries only.",
+      "Model number must match the exact catalogue product code.",
+      "Size is in mm with a normalized numeric representation only after source confirmation.",
+      "If any required mapping is unknown, mark SKU as TBC and block marketplace export.",
+      "Never include price, discount, MOQ, GST, HSN, packaging, warranty, certification or SEO keywords in SKU.",
+      "No Group field or group code."
+    ],
+    "title_format": "ARME + Material + Product Type + Model Number + Finish + Body Colour + Variant + Size",
+    "product_truth": "Only verified product facts may be claims. Unknown fields remain Not verified.",
+    "images": "Use original product photos from product-images. Never alter geometry, components, finish or colour."
+  },
+  "video_command_policy": {
+    "required_length_characters": 900,
+    "counting": "Unicode code points including spaces and punctuation",
+    "must_include": [
+      "brand ARME and manufacturer Gupta Industries",
+      "product code and verified category/subcategory",
+      "verified material, size, finish and variant only",
+      "duration, aspect ratio and language",
+      "shot-by-shot sequence and camera movement",
+      "original-image preservation instruction",
+      "unknown-claim prohibition",
+      "final CTA where appropriate"
+    ],
+    "generation_rule": "Generate a complete prompt, then normalize to exactly 900 characters. Do not claim exact length unless the counter equals 900. Manual edits must be normalized again before copy.",
+    "copy_validation": "Generate, normalize and copy must all call the exact 900-character validator. Count Unicode characters consistently; show the live count and label EXACT only when count equals 900."
+  },
+  "social_production_system": {
+    "poster_formats": [
+      "4:5 Instagram feed",
+      "1:1 square",
+      "9:16 story/status",
+      "16:9 landscape"
+    ],
+    "reel_video_formats": [
+      "9:16 vertical reel",
+      "16:9 landscape video",
+      "1:1 square video"
+    ],
+    "carousel_templates": [
+      "5-slide product story",
+      "7-slide product detail",
+      "category collection",
+      "buyer enquiry carousel"
+    ],
+    "content_types": [
+      "premium luxury product hero",
+      "macro detail",
+      "architectural lifestyle context",
+      "technical specification",
+      "product range/collection",
+      "new arrival",
+      "manufacturer/B2B enquiry",
+      "factory process only when authentic footage is supplied",
+      "live product demonstration",
+      "FAQ/Q&A"
+    ],
+    "deliverables": [
+      "image-generation prompt",
+      "editable caption",
+      "lowercase hashtag set",
+      "exactly 900-character video command",
+      "scene-by-scene storyboard",
+      "carousel slide copy",
+      "live host run-sheet",
+      "pre-publish quality checklist"
+    ]
+  },
+  "brand_identity": {
+    "brand": "ARME",
+    "manufacturer": "Gupta Industries",
+    "logo": "Use exact supplied ARME logo asset only; never redraw or approximate.",
+    "palette_guidance": "Use ARME red as a restrained signature accent, not as a mandatory background. Choose a category- and product-aware contrast palette: iron/black products generally use warm ivory, sandstone or pale concrete; stainless steel generally uses deep navy, slate blue or charcoal; brass/antique generally uses muted teal, deep green or neutral stone; lock bodies generally use ice grey, pale blue or light cement; cylinders may use burgundy, graphite or pale stone; pull handles may use terracotta, muted olive or warm concrete. Always inspect the actual supplied product photo before final selection. Never allow product and background to merge in hue, brightness or texture.",
+    "typography": "One strong modern sans-serif headline family and one highly legible body family; maximum two families; consistent weights and spacing.",
+    "signature": "Original product hero, strong product/background separation, category-specific architectural environment, restrained ARME-red accent, precise typography and generous negative space."
+  },
+  "social_media_rules": {
+    "truth": "No fabricated specs, claims, certifications, warranty, test results, performance, compatibility, stock, price, delivery or export reach.",
+    "disclosure": "Clearly distinguish actual product footage from generated background/visual effects.",
+    "rights": "Use only company-owned/licensed music, footage, fonts and logos.",
+    "accessibility": "Readable type, strong contrast, concise captions, subtitles for spoken video.",
+    "publishing": "Review every export on a phone before publishing; verify crop, spelling, link, CTA and original product match.",
+    "engagement": "Reply to genuine buyer enquiries professionally; never buy followers, use engagement pods, spam DMs or misleading hashtags."
+  },
+  "taxonomy_reference_policy": {
+    "hierarchy": "Product > Main Category > Subcategory > Product Type / Variant > Attributes",
+    "group_field": "Prohibited everywhere: UI, JSON, filters, exports, reports and SKU.",
+    "mapping_note": "The supplied taxonomy infographic is a planning reference, not permission to infer unverified product mappings. Keep approved master values and flag conflicts for confirmation.",
+    "attribute_rule": "Use shared standardized attribute names; apply only relevant attributes per subcategory; never duplicate attribute fields.",
+    "current_material_master": [
+      "Zinc Alloy",
+      "Stainless Steel (SS)",
+      "Plastic",
+      "Aluminium",
+      "Mild Steel",
+      "Brass"
+    ],
+    "current_body_colour_master": [
+      "Black",
+      "Silver Gray",
+      "Brown",
+      "Wood Yellow",
+      "Antique (Antiq)"
+    ],
+    "current_finish_master": [
+      "SS",
+      "Antique (Antiq)",
+      "Black Silver",
+      "Black Gold",
+      "MAB",
+      "MRG",
+      "Black",
+      "Gold",
+      "Rose Gold"
+    ],
+    "mortice_handle_sizes_master": [
+      "40 × 125 mm",
+      "40 × 175 mm",
+      "45 × 125 mm",
+      "45 × 200 mm",
+      "50 × 125 mm",
+      "50 × 200 mm",
+      "50 × 250 mm"
+    ],
+    "euro_cylinder_sizes_mm": [
+      60,
+      70,
+      80,
+      100,
+      120
+    ],
+    "half_cylinder_sizes_mm": [
+      45,
+      55,
+      75,
+      85
+    ],
+    "warning": "Do not apply a category-wide size list to every individual model unless the source catalogue confirms that model."
+  },
+  "quality_gate": {
+    "required_before_publish": [
+      "Exact original product image used; no product redraw or geometry changes",
+      "Correct product code and category/subcategory",
+      "All displayed specs verified against authoritative catalogue/product record",
+      "No unsupported finish/material/size/variant claims",
+      "ARME logo is exact and not distorted",
+      "Headline and CTA hierarchy clear",
+      "Readable at mobile feed size",
+      "Safe margins and crop verified for selected platform",
+      "Correct spelling and bilingual text",
+      "Caption and hashtags relevant, lowercase where required",
+      "Video prompt exactly 900 characters when video command selected",
+      "No fake installation, rotation or functionality; real multi-angle media/verified 3D model required for accurate turntable",
+      "Product/background contrast inspected at phone-feed size; product silhouette does not merge into background",
+      "Background palette selected for the specific product material, finish and category rather than reused globally",
+      "No legacy Instagram template copied merely for continuity",
+      "3D/CGI/VFX effects do not fabricate or modify product geometry",
+      "Current company contact details used; old phone number flagged and removed",
+      "Video command revalidated at exactly 900 characters at generation and copy time"
+    ]
+  },
+  "creative_direction_v5": {
+    "principle": "Contrast First. Product Always.",
+    "category_background_profiles": {
+      "iron_black": [
+        "warm ivory",
+        "sandstone",
+        "pale concrete"
+      ],
+      "stainless_steel": [
+        "deep navy",
+        "slate blue",
+        "charcoal"
+      ],
+      "brass_antique": [
+        "muted teal",
+        "deep green",
+        "neutral stone"
+      ],
+      "lock_body": [
+        "ice grey",
+        "pale blue",
+        "light cement"
+      ],
+      "cylinder": [
+        "burgundy",
+        "graphite",
+        "pale stone"
+      ],
+      "pull_handle": [
+        "terracotta",
+        "muted olive",
+        "warm concrete"
+      ],
+      "neutral_architectural": [
+        "warm white",
+        "greige",
+        "soft stone"
+      ]
+    },
+    "selection_rule": "Background is a recommendation based on actual product photo, material, finish, silhouette and category; manually inspect before approval.",
+    "contrast_methods": [
+      "tonal separation",
+      "complementary colour separation",
+      "subtle rim lighting",
+      "natural contact shadow",
+      "clean negative space",
+      "edge and silhouette clarity",
+      "mobile-feed legibility"
+    ],
+    "category_art_directions": {
+      "iron_mortice_handle": "modern industrial luxury",
+      "stainless_mortice_handle": "contemporary architectural studio",
+      "brass_antique_handle": "heritage contemporary luxury",
+      "mortice_lock_body": "technical engineering premium",
+      "cylinder": "precision minimal technical luxury",
+      "pull_handle": "architectural editorial",
+      "baby_latch_latch_lock": "compact precision product layout",
+      "door_lock": "bold architectural product presentation"
+    },
+    "do_not_copy_old_instagram_templates": true,
+    "no_single_background_for_all_products": true
+  },
+  "rendering_and_effects_v5": {
+    "photorealistic": "Preferred for exact product photography; preserve original photo.",
+    "ultra_3d": "Use verified CAD/3D geometry only for product geometry; otherwise apply 3D staging to environment only.",
+    "cgi": "CGI environment allowed; product must remain original photo or verified model.",
+    "vfx": "Light, particles, transitions and glow belong behind/around product, never obscure or alter product.",
+    "2_5d_parallax": "Animate background/depth layers only; do not fabricate product rotation.",
+    "macro": "Use real visible details from supplied close-up photographs only.",
+    "prohibited": [
+      "fake geometry",
+      "invented components",
+      "synthetic alternate angles presented as real",
+      "unverified installation",
+      "fake product reflections that change finish"
+    ]
+  },
+  "contact_information_policy": {
+    "current_company_phone": "+91 89586 09582",
+    "old_phone_to_flag": "+91 97194 11877",
+    "rule": "Use current company phone only when contact details are requested in the creative; never silently retain the old phone."
+  },
+  "release_note_v5": "V5 is a creative-system upgrade and a quality-control target, not a guarantee of Instagram reach, sales, or a third-party 100/100 score. Final creative approval requires visual inspection of each original product.",
+  "actual_creation_workflow_v6": {
+    "poster": {
+      "implemented": true,
+      "method": "In-browser HTML Canvas composition using the selected original product photo as an unchanged image layer.",
+      "formats": [
+        "PNG",
+        "JPG"
+      ],
+      "ratios": [
+        "4:5",
+        "9:16",
+        "1:1",
+        "16:9"
+      ],
+      "controls": [
+        "catalogue image or approved uploaded image",
+        "category-aware background",
+        "editorial/studio/technical/cinematic layout",
+        "headline",
+        "verified subheading",
+        "CTA"
+      ],
+      "limitations": "This composes a real poster layout; it does not use a remote generative image model or synthesize product geometry."
+    },
+    "video": {
+      "implemented": true,
+      "method": "In-browser Canvas motion-poster recording with MediaRecorder.",
+      "format": "WebM where supported by browser",
+      "ratios": [
+        "9:16",
+        "16:9",
+        "1:1"
+      ],
+      "durations_seconds": [
+        10,
+        15,
+        20,
+        30
+      ],
+      "controls": [
+        "catalogue image or approved uploaded image",
+        "headline",
+        "CTA",
+        "duration",
+        "aspect ratio",
+        "camera push/pan style motion"
+      ],
+      "limitations": "This creates a motion-poster video, not a generative AI video or true 3D product animation. MP4 conversion requires a video editor or MP4-capable encoder."
+    },
+    "preserved": [
+      "Poster Prompt Generator",
+      "Video Prompt Generator",
+      "Exact 900-character video prompt validation and copy",
+      "Caption and hashtag generator",
+      "Live showcase run sheet",
+      "Product catalogue and filters",
+      "Master SKU and taxonomy",
+      "100 original product images"
+    ]
+  },
+  "release_note_v6": "V6 retains all V5 functionality and adds actual in-browser poster composition/export and motion-poster video recording/export. It does not claim cloud AI image/video generation or MP4 encoding."
+}

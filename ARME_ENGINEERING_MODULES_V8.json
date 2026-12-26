@@ -1,0 +1,155 @@
+{
+  "schema": "arme.engineering.modules.v8",
+  "version": "8.0.0",
+  "shared_policy": {
+    "product_identity": "ARME",
+    "manufacturer": "Gupta Industries",
+    "category_and_subcategory_separate": true,
+    "group_field": "prohibited",
+    "original_product_geometry_lock": true,
+    "unknown_product_facts": "omit_or_mark_not_verified",
+    "human_approval_required": true
+  },
+  "modules": [
+    {
+      "id": "cad_3d",
+      "name": "3D CAD Asset Preview",
+      "status": "implemented_local",
+      "inputs": [
+        "verified .glb",
+        ".gltf"
+      ],
+      "outputs": [
+        "browser_model_preview",
+        "3d_asset_manifest.json"
+      ],
+      "limitations": [
+        "Requires genuine verified CAD/3D geometry",
+        "No CAD authoring or dimension validation in browser",
+        "Model viewer library requires internet access"
+      ]
+    },
+    {
+      "id": "cgi_vfx",
+      "name": "CGI / VFX Render Job Builder",
+      "status": "implemented_handoff",
+      "inputs": [
+        "selected_product",
+        "verified_asset_filename",
+        "render_engine",
+        "scene",
+        "output_format",
+        "notes"
+      ],
+      "outputs": [
+        "ARME_CGI_VFX_RENDER_JOB.json"
+      ],
+      "execution": "External Blender/Unreal/VFX renderer required"
+    },
+    {
+      "id": "social_publishing",
+      "name": "Social Campaign Scheduler",
+      "status": "implemented_local_planner",
+      "inputs": [
+        "platform",
+        "market",
+        "deliverable",
+        "planned_datetime",
+        "approved_caption"
+      ],
+      "outputs": [
+        "campaign_queue.json",
+        "calendar.ics"
+      ],
+      "limitations": [
+        "No direct publishing until official OAuth/API and secure backend are configured"
+      ]
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics CSV Import",
+      "status": "implemented_local",
+      "inputs": [
+        "platform_exported_csv"
+      ],
+      "outputs": [
+        "summary_metrics",
+        "analytics_report.json"
+      ],
+      "limitations": [
+        "Only summarizes user-provided CSV; no live platform data"
+      ]
+    },
+    {
+      "id": "product_qa",
+      "name": "Product Accuracy QA",
+      "status": "implemented_rule_based_local",
+      "checks": [
+        "product_code",
+        "sku",
+        "category",
+        "subcategory_group_rule",
+        "image_mapping",
+        "market",
+        "deliverable",
+        "approval_gate",
+        "unknown_fact_policy",
+        "product_identity_lock"
+      ],
+      "limitations": [
+        "Not visual AI inspection",
+        "Not product certification",
+        "Human source verification remains required"
+      ]
+    },
+    {
+      "id": "approval_audit",
+      "name": "Approval & Audit Log",
+      "status": "implemented_browser_local",
+      "outputs": [
+        "local_approval_events",
+        "audit_log.json"
+      ],
+      "limitations": [
+        "Browser-local and user-editable; not tamper-proof server audit"
+      ]
+    },
+    {
+      "id": "enterprise_security",
+      "name": "Enterprise Security",
+      "status": "readiness_checklist_only",
+      "required_for_production": [
+        "server_authentication",
+        "role_based_access_control",
+        "encrypted_storage",
+        "oauth_token_vault",
+        "tamper_resistant_audit_logs",
+        "upload_scanning",
+        "rate_limiting",
+        "secure_headers",
+        "backups",
+        "penetration_testing"
+      ]
+    }
+  ],
+  "integration_contracts": {
+    "blender": {
+      "handoff_file": "ARME_CGI_VFX_RENDER_JOB.json",
+      "execution": "manual_or_backend_worker"
+    },
+    "social_platforms": {
+      "providers": [
+        "Instagram",
+        "Facebook",
+        "YouTube",
+        "LinkedIn"
+      ],
+      "auth": "OAuth via secure backend only",
+      "direct_publish": "not_connected"
+    },
+    "analytics": {
+      "source": "user_uploaded_csv",
+      "live_api": "not_connected"
+    }
+  }
+}
