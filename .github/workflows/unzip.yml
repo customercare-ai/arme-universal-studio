@@ -1,0 +1,114 @@
+
+name: Extract ARME Final Master ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract-and-commit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Find uploaded ARME ZIP
+        id: zip
+        shell: bash
+        run: |
+          ZIP_FILE="ARME_UNIVERSAL_STUDIO_FINAL_MASTER_PATCHED_V11_0_1.zip"
+
+          if [ ! -f "$ZIP_FILE" ]; then
+            echo "ERROR: ZIP file not found: $ZIP_FILE"
+            echo "Files available in repository:"
+            ls -la
+            exit 1
+          fi
+
+          echo "ZIP_FILE=$ZIP_FILE" >> "$GITHUB_ENV"
+
+      - name: Extract ZIP
+        shell: bash
+        run: |
+          mkdir -p extracted
+
+          unzip -q "$ZIP_FILE" -d extracted
+
+          SOURCE_DIR="extracted/ARME_UNIVERSAL_ADVANCED_STUDIO_V10"
+
+          if [ ! -d "$SOURCE_DIR" ]; then
+            echo "ERROR: Expected project folder not found."
+            find extracted -maxdepth 3 -type f | head -100
+            exit 1
+          fi
+
+          if [ ! -f "$SOURCE_DIR/index.html" ]; then
+            echo "ERROR: index.html missing inside extracted project."
+            exit 1
+          fi
+
+          echo "ZIP extracted successfully."
+
+      - name: Copy project files to repository root
+        shell: bash
+        run: |
+          rsync -a extracted/ARME_UNIVERSAL_ADVANCED_STUDIO_V10/ ./
+
+          if [ ! -f index.html ]; then
+            echo "ERROR: Root index.html missing."
+            exit 1
+          fi
+
+          if [ ! -f package.json ]; then
+            echo "ERROR: package.json missing."
+            exit 1
+          fi
+
+          echo "Project files copied to repository root."
+
+      - name: Validate JSON files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          files = list(Path(".").rglob("*.json"))
+          for file in files:
+              if ".git" not in file.parts:
+                  with file.open(encoding="utf-8") as f:
+                      json.load(f)
+
+          print(f"PASS: {len(files)} JSON files checked.")
+          PY
+
+      - name: Run project tests
+        run: npm test
+
+      - name: Commit extracted project
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Extract ARME Final Master V11.0.1"
+            git push origin HEAD:main
+          fi
+
+      - name: Final structure check
+        run: |
+          test -f index.html
+          test -f package.json
+          test -d tests
+
+          echo "SUCCESS: ARME Final Master is extracted in repository root."
