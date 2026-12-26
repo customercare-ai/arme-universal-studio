@@ -7,94 +7,142 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: arme-final-master-extract
+  cancel-in-progress: false
+
 jobs:
   extract-and-commit:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
-      - name: Find uploaded ARME ZIP
-        id: zip
+      - name: Locate and verify uploaded ZIP
         shell: bash
         run: |
+          set -euo pipefail
+
           ZIP_FILE="ARME_UNIVERSAL_STUDIO_FINAL_MASTER_PATCHED_V11_0_1.zip"
 
-          if [ ! -f "$ZIP_FILE" ]; then
-            echo "ERROR: ZIP file not found: $ZIP_FILE"
-            echo "Files available in repository:"
-            ls -la
+          if [[ ! -f "$ZIP_FILE" ]]; then
+            echo "::error::ZIP file not found: $ZIP_FILE"
+            ls -lah
             exit 1
           fi
 
-          echo "ZIP_FILE=$ZIP_FILE" >> "$GITHUB_ENV"
+          unzip -tq "$ZIP_FILE"
+          echo "PASS: ZIP integrity verified."
 
-      - name: Extract ZIP
+      - name: Extract project
         shell: bash
         run: |
-          mkdir -p extracted
+          set -euo pipefail
 
-          unzip -q "$ZIP_FILE" -d extracted
+          TEMP_DIR="$RUNNER_TEMP/arme-final-master"
+          mkdir -p "$TEMP_DIR"
 
-          SOURCE_DIR="extracted/ARME_UNIVERSAL_ADVANCED_STUDIO_V10"
+          unzip -q \
+            "ARME_UNIVERSAL_STUDIO_FINAL_MASTER_PATCHED_V11_0_1.zip" \
+            -d "$TEMP_DIR"
 
-          if [ ! -d "$SOURCE_DIR" ]; then
-            echo "ERROR: Expected project folder not found."
-            find extracted -maxdepth 3 -type f | head -100
+          SOURCE_DIR="$TEMP_DIR/ARME_UNIVERSAL_ADVANCED_STUDIO_V10"
+
+          if [[ ! -d "$SOURCE_DIR" ]]; then
+            echo "::error::Project folder missing."
             exit 1
           fi
 
-          if [ ! -f "$SOURCE_DIR/index.html" ]; then
-            echo "ERROR: index.html missing inside extracted project."
-            exit 1
-          fi
+          for required in index.html package.json tests; do
+            if [[ ! -e "$SOURCE_DIR/$required" ]]; then
+              echo "::error::Missing required item: $required"
+              exit 1
+            fi
+          done
 
-          echo "ZIP extracted successfully."
+          echo "SOURCE_DIR=$SOURCE_DIR" >> "$GITHUB_ENV"
+          echo "PASS: Project extracted."
 
       - name: Copy project files to repository root
         shell: bash
         run: |
-          rsync -a extracted/ARME_UNIVERSAL_ADVANCED_STUDIO_V10/ ./
+          set -euo pipefail
 
-          if [ ! -f index.html ]; then
-            echo "ERROR: Root index.html missing."
-            exit 1
-          fi
+          rsync -a \
+            --exclude='.github/workflows/validate.yml' \
+            "$SOURCE_DIR/" ./
 
-          if [ ! -f package.json ]; then
-            echo "ERROR: package.json missing."
-            exit 1
-          fi
+          test -f index.html
+          test -f package.json
+          test -d tests
 
-          echo "Project files copied to repository root."
+          echo "PASS: Files copied to repository root."
 
       - name: Validate JSON files
         shell: bash
         run: |
+          set -euo pipefail
+
           python3 - <<'PY'
           import json
           from pathlib import Path
 
-          files = list(Path(".").rglob("*.json"))
-          for file in files:
-              if ".git" not in file.parts:
-                  with file.open(encoding="utf-8") as f:
-                      json.load(f)
+          files = [
+              p for p in Path(".").rglob("*.json")
+              if ".git" not in p.parts
+              and "node_modules" not in p.parts
+          ]
 
-          print(f"PASS: {len(files)} JSON files checked.")
+          for path in files:
+              with path.open(encoding="utf-8") as f:
+                  json.load(f)
+
+          print(f"PASS: {len(files)} JSON files validated.")
           PY
 
-      - name: Run project tests
-        run: npm test
+      - name: Run automated project tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm test
+
+      - name: Verify product images
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          IMAGE_COUNT=$(find product-images -type f \
+            \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) \
+            | wc -l)
+
+          echo "Product images found: $IMAGE_COUNT"
+
+          if [[ "$IMAGE_COUNT" -lt 100 ]]; then
+            echo "::error::Less than 100 product images found."
+            exit 1
+          fi
+
+          echo "PASS: Product image check."
+
+      - name: Remove uploaded ZIP
+        shell: bash
+        run: |
+          rm -f \
+            "ARME_UNIVERSAL_STUDIO_FINAL_MASTER_PATCHED_V11_0_1.zip"
 
       - name: Commit extracted project
         shell: bash
         run: |
+          set -euo pipefail
+
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -A
 
@@ -105,10 +153,14 @@ jobs:
             git push origin HEAD:main
           fi
 
-      - name: Final structure check
+      - name: Final structure verification
+        shell: bash
         run: |
+          set -euo pipefail
+
           test -f index.html
           test -f package.json
           test -d tests
+          test -d product-images
 
-          echo "SUCCESS: ARME Final Master is extracted in repository root."
+          echo "SUCCESS: ARME Final Master extracted."
